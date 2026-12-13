@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "ServiceHub",
+    "slug": "servicehub-mobile",
+    "scheme": "servicehub",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.servicehub.customer",
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "ServiceHub uses your location to auto-fill your service address and match nearby technicians."
+      }
+    },
+    "android": {
+      "package": "com.servicehub.customer",
+      "adaptiveIcon": {
+        "backgroundColor": "#2563EB"
+      },
+      "permissions": [
+        "POST_NOTIFICATIONS",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#2563EB"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "ServiceHub uses your location to auto-fill your service address and match nearby technicians."
+        }
+      ],
+      "expo-status-bar",
+      "expo-font"
+    ]
+  }
+}

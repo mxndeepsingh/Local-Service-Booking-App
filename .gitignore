@@ -1,0 +1,22 @@
+# Environment configuration
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Generated build output
+dist/
+build/
+web-build/
+
+# Local tooling and operating-system files
+.DS_Store
+.expo/
+*.log
+
+# Native build artifacts and local signing configuration
+mobile/ios/
+mobile/android/
+mobile/.env*.local
